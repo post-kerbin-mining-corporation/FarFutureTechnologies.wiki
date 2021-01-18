@@ -82,18 +82,83 @@ A direct improvement on the fission fragment platter design, this engine suspend
 
 ## X-2 'Heinlein' Nuclear Salt Water Rocket Engine
 ![](https://i.imgur.com/rEIbdif.png)
+|                    | X-2 'Heinlein' Nuclear Salt Water Rocket Engine |
+|--------------------|-------------------------------------------------|
+| Technology:        | Exotic Nuclear Propulsion (2,250)                |
+| Diameter:          | 2.5                                             |
+| Mass:              | 12                                              |
+| Cost:              | 115,000                                          |
+| Propellant:        | NuclearSaltWater                                |
+| Thrust:            | 1,800                                            |
+| Specific Impulse:  | 3,850                                            |
+| Heat Production:   | 8,000                                            |
+
 Basically a continuously detonating, barely contained nuclear explosion, this rocket engine is highly radioactive, highly unpleasant and highly... awesome.
 
 ## JR-15 'Discovery' Spherical Tokamak Fusion Engine
 ![](https://i.imgur.com/DfrXtpv.png)
+|              | JR-15 'Discovery' Spherical Tokamak Fusion Engine |
+|--------------|---------------------------------------------------|
+| Technology:  | Advanced Fusion Reactions (2,250)                  |
+| Diameter:    | 3.75                                              |
+| Mass:        | 20                                                |
+| Cost:        | 235,000                                            |
+
+| Mode:              | Low Power               |
+|--------------------|-------------------------|
+| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
+| Thrust:            | 200                     |
+| Specific Impulse:  | 17,900                  |
+| Heat Production:   | 14,000                  |
+
+| Mode:              | High Power              |
+|--------------------|-------------------------|
+| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
+| Thrust:            | 400                     |
+| Specific Impulse:  | 8,000                   |
+| Heat Production:   | 7,000                   |
+
 This basic thermal fusion engine reacts Helium-3 and Deuterium in a spherical tokamak design. A variable amount of Liquid Hydrogen can be injected into the exhaust, increasing thrust at the cost of efficiency. This engine needs to charge its power banks to be activated, but can produce a cool 500 kW of power from onboard fusion fuel once activated, even if the engine isn't running. Keeping the reactor running in this way allows instant throttle response. Make sure to pack radiators!
 
 ## JR-45 'Fresnel' Mirror Cell Fusion Engine
 ![](https://i.imgur.com/XlF8xhc.png)
+|              | JR-45 'Fresnel' Mirror Cell Fusion Engine |
+|--------------|-------------------------------------------|
+| Technology:  | Exotic Fusion Reactions (4,000)            |
+| Diameter:    | 3.75                                      |
+| Mass:        | 50                                        |
+| Cost:        | 585,000                                   |
+| Note:        | Stats are given for maximum length (22m)  |
+
+| Mode:              | Reaction Products   |
+|--------------------|---------------------|
+| Propellant:        | LqdDeuterium/LqdHe3 |
+| Thrust:            | 375                 |
+| Specific Impulse:  | 200,000             |
+| Heat Production:   | 45,000              |
+
+| Mode:              | Afterburner             |
+|--------------------|-------------------------|
+| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
+| Thrust:            | 1,875                   |
+| Specific Impulse:  | 40,000                  |
+| Heat Production:   | 28,000                  |
+
 The long, thin plasma chamber of the gasdynamic mirror engine does away with confining the plasma for fusion and says 'why not just throw it down a long, narrow hallway and hope it fuses by the end of it?'. This gives great energy release and high possible fusion gain. Hydrogen can optionally be injected into the plasma for additional thrust. The length of the reaction chamber determines the performance of the engine - higher lengths cost and weigh more, but net great dividends. This engine needs to charge its power banks to be activated, but can produce a modest 250 kW of power from onboard fusion fuel once activated, even if the engine isn't running. Keeping the reactor running in this way allows instant throttle response. Make sure to pack radiators!
 
 ## A-134NG 'Casaba' Antimatter Catalyzed Microfission Engine
 ![](https://i.imgur.com/2xpUgiU.png)
+|                    | A-134NG 'Casaba' Antimatter Catalyzed Microfission Engine |
+|--------------------|-----------------------------------------------------------|
+| Technology:        | Antimatter Power (4,000)                                   |
+| Diameter:          | 5.00 (attachment), 7.50 (engine bell)                     |
+| Mass:              | 15                                                        |
+| Cost:              | 355,000                                                   |
+| Propellant:        | Ablator/Antimatter/FissionPellets                         |
+| Thrust:            | 420                                                       |
+| Specific Impulse:  | 13,500                                                    |
+| Heat Production:   | 11,200                                                    |
+
 This engine detonates small nuclear charges with precisely directed beams of antiprotons. Simple, really. Antimatter... triggered... nuclear... bombs. The blast from the charges vaporizes an ablative nozzle, providing high efficiency thrust. This engine needs to charge its power banks to be activated, but onboard generation systems ensures that it will run independently once it gets going.
 
 ## A-7007 'Dirac' Antimatter Initiated Microfusion Engine
