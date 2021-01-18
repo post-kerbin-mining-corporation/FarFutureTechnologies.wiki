@@ -1,0 +1,1 @@
+Things to know about mining resources and their chains.
