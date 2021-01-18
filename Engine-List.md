@@ -2,18 +2,82 @@ Engines are listed here roughly in order of their appearance in the tech tree.
 
 ## X-6 'Clarke' Fission Fragment Rocket Engine
 ![](https://i.imgur.com/1CphHse.png)
+|           | X-6 'Clarke' Fission Fragment Rocket Engine |
+|--------------------|---------------------------------------------|
+| Technology:        | Experimental Nuclear Propulsion (1,500)      |
+| Diameter:          | 2.5                                         |
+| Mass:              | 10                                          |
+| Cost:              | 195,000                                      |
+| Propellant:        | Enriched Uranium                            |
+| Thrust:            | 12                                          |
+| Specific Impulse:  | 350,000                                      |
+| Heat Production:   | 15,000                                       |
+
 This novel engine considers an important question: what if you just stuck an open nuclear reactor core on the back of a spacecraft? The spinning platters in the core are coated with uranium dust, and undergo fission as they spin through the core. The fission products fly out the back at ludicrous speeds, resulting in maddeningly high specific impulse! A secondary set of magnets decelerates stray fragments, inducing a current in powerful generator coils. This creates enough power to run the engine system and more, so once this engine is running, it produces an acceptable 75 kW of electricity. However, there are downsides - barely noticeable thrust, no refuelability, and radioactivity, lots of radioactivity.
 
 ## X-20 'Verne' Pulsed Fission Engine
 ![](https://i.imgur.com/wrp7c0R.png)
+|                    | X-20 'Verne' Pulsed Fission Engine     |
+|--------------------|----------------------------------------|
+| Technology:        | Experimental Nuclear Propulsion (1,500) |
+| Diameter:          | 5                                      |
+| Mass:              | 18                                     |
+| Cost:              | 355,000                                 |
+| Propellant:        | Fission Pellets                        |
+| Thrust:            | 640                                    |
+| Specific Impulse:  | 9,500                                   |
+| Heat Production:   | 13,000                                  |
+
 A curious property of really, really high currents - when arranged properly, they generate a collapsingmagnetic field. This engine exploits this by directing pulses of extremely high current into small fission bombs, which explode with moderate force and are directed backwards by a magnetic nozzle. It's a mini Orion drive, without the powerful nukes, higher efficiency and the need for big blue capacitors. 
 
 ## JP-10 'Impulse' Magneto-Inertial Fusion Engine
 ![](https://i.imgur.com/4qlJ2Px.png)
+|              | JP-10 'Impulse' Magneto-Inertial Fusion Engine |
+|--------------|------------------------------------------------|
+| Technology:  | Fusion Rockets (1,500)                          |
+| Diameter:    | 2.5                                            |
+| Mass:        | 11                                             |
+| Cost:        | 96,000                                          |
+
+| Mode:              | Deuterium            |
+|--------------------|----------------------|
+| Propellant:        | Lithium/LqdDeuterium |
+| Thrust:            | 75                   |
+| Specific Impulse:  | 5,000                 |
+| Heat Production:   | 3,000                 |
+
+| Mode:              | D-He3                       |
+|--------------------|-----------------------------|
+| Propellant:        | Lithium/LqdDeuterium/LqdHe3 |
+| Thrust:            | 100                         |
+| Specific Impulse:  | 7,500                        |
+| Heat Production:   | 3,000                        |
+
 Simple, entry-level fusion by using cylindrical plasma liners made of lithium, crushed by magnetic coils. These coils crush fuel gases which undergo fusion. Deuterium or a Deuterium-He3 mix can be used - using the higher performance fuel increases power and decreases heat generation. This engine needs to charge its power banks to be activated, and still uses a small amount of power when running.
 
 ## X-7 'Asimov' Afterburning Fission Fragment Rocket Engine
 ![](https://i.imgur.com/7juBG21.png)
+|              | X-7 'Asimov' Afterburning Fission Fragment Rocket Engine |
+|--------------|----------------------------------------------------------|
+| Technology:  | Exotic Nuclear Propulsion (2,250)                         |
+| Diameter:    | 3.75                                                     |
+| Mass:        | 18                                                       |
+| Cost:        | 275,000                                                   |
+
+| Mode:              | Fission Fragment |
+|--------------------|------------------|
+| Propellant:        | FissionParticles |
+| Thrust:            | 30               |
+| Specific Impulse:  | 450,000           |
+| Heat Production:   | 16,000            |
+
+| Mode:              | Afterburner          |
+|--------------------|----------------------|
+| Propellant:        | FissionParticles/LH2 |
+| Thrust:            | 300                  |
+| Specific Impulse:  | 45,000                |
+| Heat Production:   | 12,500                |
+
 A direct improvement on the fission fragment platter design, this engine suspends a particulate dust of fissionable particles in the centre of a reaction chamber using a weak magnetic field. The dust undergoes fission, and the reaction products are expelled at high energy from the rocket at incredible speeds, guided but not restrained by the magnetic field. A secondary set of magnets decelerates stray fragments, inducing a current in powerful generator coils. This creates enough power to run the engine system and more, so once this engine is running, it produces an acceptable 125 kW of electricity. In order to try to boost the thrust, Liquid Hydrogen can be injected into the beam of radioactive death, cutting efficiency but improving thrust from barely noticeable to merely pitiful.
 
 ## X-2 'Heinlein' Nuclear Salt Water Rocket Engine
