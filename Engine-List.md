@@ -55,19 +55,12 @@ A curious property of really, really high currents - when arranged properly, the
 | Mass:        | 11                                             |
 | Cost:        | 96,000                                          |
 
-| Mode:              | Deuterium            |
-|--------------------|----------------------|
-| Propellant:        | Lithium/LqdDeuterium |
-| Thrust:            | 75                   |
-| Specific Impulse:  | 5,000                 |
-| Heat Production:   | 3,000                 |
-
-| Mode:              | D-He3                       |
-|--------------------|-----------------------------|
-| Propellant:        | Lithium/LqdDeuterium/LqdHe3 |
-| Thrust:            | 100                         |
-| Specific Impulse:  | 7,500                        |
-| Heat Production:   | 3,000                        |
+| Mode:             | Deuterium            | D-He3                       |
+|-------------------|----------------------|-----------------------------|
+| Propellant:       | Lithium/LqdDeuterium | Lithium/LqdDeuterium/LqdHe3 |
+| Thrust:           | 75                   | 100                         |
+| Specific Impulse: | 5,000                | 7,500                       |
+| Heat:             | 3,000                | 3,000                       |
 
 Simple, entry-level fusion by using cylindrical plasma liners made of lithium, crushed by magnetic coils. These coils crush fuel gases which undergo fusion. Deuterium or a Deuterium-He3 mix can be used - using the higher performance fuel increases power and decreases heat generation. This engine needs to charge its power banks to be activated, and still uses a small amount of power when running.
 
@@ -80,19 +73,12 @@ Simple, entry-level fusion by using cylindrical plasma liners made of lithium, c
 | Mass:        | 18                                                       |
 | Cost:        | 275,000                                                   |
 
-| Mode:              | Fission Fragment |
-|--------------------|------------------|
-| Propellant:        | FissionParticles |
-| Thrust:            | 30               |
-| Specific Impulse:  | 450,000           |
-| Heat Production:   | 16,000            |
-
-| Mode:              | Afterburner          |
-|--------------------|----------------------|
-| Propellant:        | FissionParticles/LH2 |
-| Thrust:            | 300                  |
-| Specific Impulse:  | 45,000                |
-| Heat Production:   | 12,500                |
+| Mode:             | Fission Fragment | Afterburner          |
+|-------------------|------------------|----------------------|
+| Propellant:       | FissionParticles | FissionParticles/LH2 |
+| Thrust:           | 30               | 300                  |
+| Specific Impulse: | 450,000          | 45,000               |
+| Heat:             | 16,000           | 12,500               |
 
 A direct improvement on the fission fragment platter design, this engine suspends a particulate dust of fissionable particles in the centre of a reaction chamber using a weak magnetic field. The dust undergoes fission, and the reaction products are expelled at high energy from the rocket at incredible speeds, guided but not restrained by the magnetic field. A secondary set of magnets decelerates stray fragments, inducing a current in powerful generator coils. This creates enough power to run the engine system and more, so once this engine is running, it produces an acceptable 125 kW of electricity. In order to try to boost the thrust, Liquid Hydrogen can be injected into the beam of radioactive death, cutting efficiency but improving thrust from barely noticeable to merely pitiful.
 
@@ -120,19 +106,12 @@ Basically a continuously detonating, barely contained nuclear explosion, this ro
 | Mass:        | 20                                                |
 | Cost:        | 235,000                                            |
 
-| Mode:              | Low Power               |
-|--------------------|-------------------------|
-| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
-| Thrust:            | 200                     |
-| Specific Impulse:  | 17,900                  |
-| Heat Production:   | 14,000                  |
-
-| Mode:              | High Power              |
-|--------------------|-------------------------|
-| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
-| Thrust:            | 400                     |
-| Specific Impulse:  | 8,000                   |
-| Heat Production:   | 7,000                   |
+| Mode:             | Low Power               | High Power              |
+|-------------------|-------------------------|-------------------------|
+| Propellant:       | LH2/LqdDeuterium/LqdHe3 | LH2/LqdDeuterium/LqdHe3 |
+| Thrust:           | 200                     | 400                     |
+| Specific Impulse: | 17,900                  | 8,000                   |
+| Heat:             | 14,000                  | 7,000                   |
 
 This basic thermal fusion engine reacts Helium-3 and Deuterium in a spherical tokamak design. A variable amount of Liquid Hydrogen can be injected into the exhaust, increasing thrust at the cost of efficiency. This engine needs to charge its power banks to be activated, but can produce a cool 500 kW of power from onboard fusion fuel once activated, even if the engine isn't running. Keeping the reactor running in this way allows instant throttle response. Make sure to pack radiators!
 
@@ -146,19 +125,12 @@ This basic thermal fusion engine reacts Helium-3 and Deuterium in a spherical to
 | Cost:        | 585,000                                   |
 | Note:        | Stats are given for maximum length (22m)  |
 
-| Mode:              | Reaction Products   |
-|--------------------|---------------------|
-| Propellant:        | LqdDeuterium/LqdHe3 |
-| Thrust:            | 375                 |
-| Specific Impulse:  | 200,000             |
-| Heat Production:   | 45,000              |
-
-| Mode:              | Afterburner             |
-|--------------------|-------------------------|
-| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
-| Thrust:            | 1,875                   |
-| Specific Impulse:  | 40,000                  |
-| Heat Production:   | 28,000                  |
+| Mode:             | Reaction Products   | Afterburner             |
+|-------------------|---------------------|-------------------------|
+| Propellant:       | LqdDeuterium/LqdHe3 | LH2/LqdDeuterium/LqdHe3 |
+| Thrust:           | 375                 | 1,875                   |
+| Specific Impulse: | 200,000             | 40,000                  |
+| Heat:             | 45,000              | 28,000                  |
 
 The long, thin plasma chamber of the gasdynamic mirror engine does away with confining the plasma for fusion and says 'why not just throw it down a long, narrow hallway and hope it fuses by the end of it?'. This gives great energy release and high possible fusion gain. Hydrogen can optionally be injected into the plasma for additional thrust. The length of the reaction chamber determines the performance of the engine - higher lengths cost and weigh more, but net great dividends. This engine needs to charge its power banks to be activated, but can produce a modest 250 kW of power from onboard fusion fuel once activated, even if the engine isn't running. Keeping the reactor running in this way allows instant throttle response. Make sure to pack radiators!
 
@@ -201,19 +173,12 @@ This engine leverages antimatter to help small quantities of deuterium and Heliu
 | Mass:        | 45                                                   |
 | Cost:        | 730,000                                              |
 
-| Mode:              | Reaction Products   |
-|--------------------|---------------------|
-| Propellant:        | LqdDeuterium/LqdHe3 |
-| Thrust:            | 40                  |
-| Specific Impulse:  | 520,000             |
-| Heat Production:   | 30,500              |
-
-| Mode:              | Low Density         |
-|--------------------|---------------------|
-| Propellant:        | LqdDeuterium/LqdHe3 |
-| Thrust:            | 80                  |
-| Specific Impulse:  | 260,000             |
-| Heat Production:   | 25,500              |
+| Mode:             | Reaction Products   | Low Density         |
+|-------------------|---------------------|---------------------|
+| Propellant:       | LqdDeuterium/LqdHe3 | LqdDeuterium/LqdHe3 |
+| Thrust:           | 40                  | 80                  |
+| Specific Impulse: | 520,000             | 260,000             |
+| Heat:             | 30,500              | 25,500              |
 
 Commence primary ignition! A precisely timed array of high-power laser beams converges on a single isolated pellet of Deuterium and Helium-3, generated in the onboard pellet factory. Vaporization of the outer shell compresses the fuels to a high degree, initiating fusion of the core. This model of drive uses only reaction products as exhaust using a powerful magnetic nozzle, resulting in a great specific impulse but a low thrust. Additional Deuterium feedstock can be used in each pellet, modestly increasing thrust. This engine needs to charge its power banks to be activated, but uses no energy while running.
 
@@ -241,19 +206,12 @@ This advanced magnetic fusion engine reacts Helium-3 and Deuterium in a spherica
 | Mass:        | 32                                                |
 | Cost:        | 235,000                                           |
 
-| Mode:              | Reaction Products   |
-|--------------------|---------------------|
-| Propellant:        | LqdDeuterium/LqdHe3 |
-| Thrust:            | 1,100               |
-| Specific Impulse:  | 265,000             |
-| Heat Production:   | 54,000              |
-
-| Mode:              | Afterburner             |
-|--------------------|-------------------------|
-| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
-| Thrust:            | 2,800                   |
-| Specific Impulse:  | 85,000                  |
-| Heat Production:   | 36,000                  |
+| Mode:             | Reaction Products   | Afterburner             |
+|-------------------|---------------------|-------------------------|
+| Propellant:       | LqdDeuterium/LqdHe3 | LH2/LqdDeuterium/LqdHe3 |
+| Thrust:           | 1,100               | 2,800                   |
+| Specific Impulse: | 265,000             | 85,000                  |
+| Heat:             | 54,000              | 36,000                  |
 
 This engine uses a combination of magnetic confinement and zeta-pinch effects to compress fusion plasmas highly efficiently. This results in great performance as the plume of nuclear fire sprays out the back of the 'open concept' reaction chamber. This engine needs to charge its power banks to be activated, but once running generates up to 750 kW of electrical power siphoned off from the plasma stream to charge ship power banks.
 
