@@ -1,5 +1,19 @@
 Engines are listed here roughly in order of their appearance in the tech tree.
 
+* [X-6 'Clarke' Fission Fragment Rocket Engine](#X-6-'Clarke'-Fission-Fragment-Rocket-Engine)
+* [X-20 'Verne' Pulsed Fission Engine](#X-20-'Verne'-Pulsed-Fission-Engine)
+* [JP-10 'Impulse' Magneto-Inertial Fusion Engine](#JP-10-'Impulse'-Magneto-Inertial-Fusion-Engine)
+* [X-7 'Asimov' Afterburning Fission Fragment Rocket Engine](#X-7-'Asimov'-Afterburning-Fission-Fragment-Rocket-Engine)
+* [X-2 'Heinlein' Nuclear Salt Water Rocket Engine](#X-2-'Heinlein'-Nuclear-Salt-Water-Rocket-Engine)
+* [JR-15 'Discovery' Spherical Tokamak Fusion Engine](#JR-15-'Discovery'-Spherical-Tokamak-Fusion-Engine)
+* [JR-45 'Fresnel' Mirror Cell Fusion Engine](#JR-45-'Fresnel'-Mirror-Cell-Fusion-Engine)
+* [A-134NG 'Casaba' Antimatter Catalyzed Microfission Engine](#A-134NG-'Casaba'-Antimatter-Catalyzed-Microfission-Engine)
+* [A-7007 'Dirac' Antimatter Initiated Microfusion Engine](#A-7007-'Dirac'-Antimatter-Initiated-Microfusion-Engine)
+* [K-80 'Hammertong' Inertial Confinement Fusion Engine](#K-80-'Hammertong'-Inertial-Confinement-Fusion-Engine)
+* [JR-20A 'Ouroboros' Torroidal Tokamak Fusion Engine](#JR-20A-'Ouroboros'-Torroidal-Tokamak-Fusion-Engine)
+* [JX-200 'Cascade' Axial Flow Z-Pinch Fusion Engine](#JX-200-'Cascade'-Axial-Flow-Z-Pinch-Fusion-Engine)
+* [A-834M 'Frisbee' Antimatter Engine](#A-834M-'Frisbee'-Antimatter-Engine)
+
 ## X-6 'Clarke' Fission Fragment Rocket Engine
 ![](https://i.imgur.com/1CphHse.png)
 |           | X-6 'Clarke' Fission Fragment Rocket Engine |
@@ -165,10 +179,6 @@ This engine detonates small nuclear charges with precisely directed beams of ant
 ![](https://i.imgur.com/WQJGBBE.png)
 This engine leverages antimatter to help small quantities of deuterium and Helium-3 along to fusion temperatures, producing efficient, albeit low-thrust propulsion with smaller mass and volumes compared to inertial or magnetically confined containment. Can also function as a fusion reactor producing a modest 200 kW of power.
 
-## JX-200 'Cascade' Axial Flow Z-Pinch Fusion Engine
-![](https://i.imgur.com/YaZ4K1E.png)
-This engine uses a combination of magnetic confinement and zeta-pinch effects to compress fusion plasmas highly efficiently. This results in great performance as the plume of nuclear fire sprays out the back of the 'open concept' reaction chamber. This engine needs to charge its power banks to be activated, but once running generates up to 750 kW of electrical power siphoned off from the plasma stream to charge ship power banks.
-
 ## K-80 'Hammertong' Inertial Confinement Fusion Engine
 ![](https://i.imgur.com/1oWihVs.png)
 Commence primary ignition! A precisely timed array of high-power laser beams converges on a single isolated pellet of Deuterium and Helium-3, generated in the onboard pellet factory. Vaporization of the outer shell compresses the fuels to a high degree, initiating fusion of the core. This model of drive uses only reaction products as exhaust using a powerful magnetic nozzle, resulting in a great specific impulse but a low thrust. Additional Deuterium feedstock can be used in each pellet, modestly increasing thrust. This engine needs to charge its power banks to be activated, but uses no energy while running.
@@ -176,6 +186,10 @@ Commence primary ignition! A precisely timed array of high-power laser beams con
 ## JR-20A 'Ouroboros' Torroidal Tokamak Fusion Engine
 ![](https://i.imgur.com/2C5EJTi.png)
 This advanced magnetic fusion engine reacts Helium-3 and Deuterium in a spherical tokamak design. The reaction system has been optimized to heat large quantities of Liquid Hydrogen, resulting in higher thrust but much lower specific impulse than other fusion systems. The use of an aerospike nozzle allows effective atmospheric operation. To reduce weight, this engine's onboard reactor does not produce a significant amount of power when running, though keeping the reactor active in this way allows instant throttle response. Make sure to pack radiators!
+
+## JX-200 'Cascade' Axial Flow Z-Pinch Fusion Engine
+![](https://i.imgur.com/YaZ4K1E.png)
+This engine uses a combination of magnetic confinement and zeta-pinch effects to compress fusion plasmas highly efficiently. This results in great performance as the plume of nuclear fire sprays out the back of the 'open concept' reaction chamber. This engine needs to charge its power banks to be activated, but once running generates up to 750 kW of electrical power siphoned off from the plasma stream to charge ship power banks.
 
 ## A-834M 'Frisbee' Antimatter Engine
 ![](https://i.imgur.com/nWGxrJu.png)
