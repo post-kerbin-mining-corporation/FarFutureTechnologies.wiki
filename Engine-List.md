@@ -179,20 +179,96 @@ This engine detonates small nuclear charges with precisely directed beams of ant
 
 ## A-7007 'Dirac' Antimatter Initiated Microfusion Engine
 ![](https://i.imgur.com/WQJGBBE.png)
+|                    | A-7007 'Dirac' Antimatter Initiated Microfusion Engine |
+|--------------------|--------------------------------------------------------|
+| Technology:        | Antimatter Power (4,000)                                |
+| Diameter:          | 2.5                                                    |
+| Mass:              | 10                                                     |
+| Cost:              | 670,000                                                |
+| Propellant:        | Antimatter/LqdDeuterium/LqdHe3                         |
+| Thrust:            | 45                                                     |
+| Specific Impulse:  | 115,000                                                |
+| Heat Production:   | 4,000                                                  |
+
 This engine leverages antimatter to help small quantities of deuterium and Helium-3 along to fusion temperatures, producing efficient, albeit low-thrust propulsion with smaller mass and volumes compared to inertial or magnetically confined containment. Can also function as a fusion reactor producing a modest 200 kW of power.
 
 ## K-80 'Hammertong' Inertial Confinement Fusion Engine
 ![](https://i.imgur.com/1oWihVs.png)
+|              | K-80 'Hammertong' Inertial Confinement Fusion Engine |
+|--------------|------------------------------------------------------|
+| Technology:  | High Density Fusion Reactions (10,000)                |
+| Diameter:    | 5                                                    |
+| Mass:        | 45                                                   |
+| Cost:        | 730,000                                              |
+
+| Mode:              | Reaction Products   |
+|--------------------|---------------------|
+| Propellant:        | LqdDeuterium/LqdHe3 |
+| Thrust:            | 40                  |
+| Specific Impulse:  | 520,000             |
+| Heat Production:   | 30,500              |
+
+| Mode:              | Low Density         |
+|--------------------|---------------------|
+| Propellant:        | LqdDeuterium/LqdHe3 |
+| Thrust:            | 80                  |
+| Specific Impulse:  | 260,000             |
+| Heat Production:   | 25,500              |
+
 Commence primary ignition! A precisely timed array of high-power laser beams converges on a single isolated pellet of Deuterium and Helium-3, generated in the onboard pellet factory. Vaporization of the outer shell compresses the fuels to a high degree, initiating fusion of the core. This model of drive uses only reaction products as exhaust using a powerful magnetic nozzle, resulting in a great specific impulse but a low thrust. Additional Deuterium feedstock can be used in each pellet, modestly increasing thrust. This engine needs to charge its power banks to be activated, but uses no energy while running.
 
 ## JR-20A 'Ouroboros' Torroidal Tokamak Fusion Engine
 ![](https://i.imgur.com/2C5EJTi.png)
+|                    | JR-20A 'Ouroboros' Torroidal Tokamak Fusion Engine |
+|--------------------|----------------------------------------------------|
+| Technology:        | High Density Fusion Reactions (10,000)              |
+| Diameter:          | 2.5                                                |
+| Mass:              | 11                                                 |
+| Cost:              | 670,000                                            |
+| Propellant:        | LH2/LqdDeuterium/LqdHe3                            |
+| Thrust:            | 1,500                                              |
+| Specific Impulse:  | 1,900                                              |
+| Heat Production:   | 7,500                                              |
+
 This advanced magnetic fusion engine reacts Helium-3 and Deuterium in a spherical tokamak design. The reaction system has been optimized to heat large quantities of Liquid Hydrogen, resulting in higher thrust but much lower specific impulse than other fusion systems. The use of an aerospike nozzle allows effective atmospheric operation. To reduce weight, this engine's onboard reactor does not produce a significant amount of power when running, though keeping the reactor active in this way allows instant throttle response. Make sure to pack radiators!
 
 ## JX-200 'Cascade' Axial Flow Z-Pinch Fusion Engine
 ![](https://i.imgur.com/YaZ4K1E.png)
+|              | JX-200 'Cascade' Axial Flow Z-Pinch Fusion Engine |
+|--------------|---------------------------------------------------|
+| Technology:  | Unified Field Theory (10,000)                      |
+| Diameter:    | 3.75                                              |
+| Mass:        | 32                                                |
+| Cost:        | 235,000                                           |
+
+| Mode:              | Reaction Products   |
+|--------------------|---------------------|
+| Propellant:        | LqdDeuterium/LqdHe3 |
+| Thrust:            | 1,100               |
+| Specific Impulse:  | 265,000             |
+| Heat Production:   | 54,000              |
+
+| Mode:              | Afterburner             |
+|--------------------|-------------------------|
+| Propellant:        | LH2/LqdDeuterium/LqdHe3 |
+| Thrust:            | 2,800                   |
+| Specific Impulse:  | 85,000                  |
+| Heat Production:   | 36,000                  |
+
 This engine uses a combination of magnetic confinement and zeta-pinch effects to compress fusion plasmas highly efficiently. This results in great performance as the plume of nuclear fire sprays out the back of the 'open concept' reaction chamber. This engine needs to charge its power banks to be activated, but once running generates up to 750 kW of electrical power siphoned off from the plasma stream to charge ship power banks.
 
 ## A-834M 'Frisbee' Antimatter Engine
 ![](https://i.imgur.com/nWGxrJu.png)
+|                    | A-834M 'Frisbee' Antimatter Engine        |
+|--------------------|-------------------------------------------|
+| Technology:        | Unified Field Theory (10,000)              |
+| Diameter:          | 5.00 (attachment), 10.00 (engine bell)    |
+| Mass:              | 85                                        |
+| Cost:              | 432,500                                   |
+| Note:              | Stats are given for maximum length (110m) |
+| Propellant:        | Antimatter/LH2                            |
+| Thrust:            | 6,000                                     |
+| Specific Impulse:  | 775,000                                   |
+| Heat Production:   | 0                                         |
+
 An endgame torch drive, the Frisbee reacts large quantities of matter with large quantities of antimatter. The resulting multi-kilometre beam of reaction products provides excellent impulse and adequate thrust. Unfortunately, the vast amounts of high energy gamma rays make the engine large, unwieldy and prone to overheating. Luckily, the integrated radiator truss can be extended to reject a fair amount of heat without adding separate radiator parts. When at its full 110m length, no additional radiators are needed to cool the engine.
