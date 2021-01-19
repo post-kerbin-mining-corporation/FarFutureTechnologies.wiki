@@ -2,15 +2,22 @@ Engines are listed here roughly in order of their appearance in the tech tree.
 
 ### Contents
 
+1,500 Science tech tier:
 * [X-6 'Clarke' Fission Fragment Rocket Engine](#x-6-clarke-fission-fragment-rocket-engine)
 * [X-20 'Verne' Pulsed Fission Engine](#x-20-verne-pulsed-fission-engine)
 * [JP-10 'Impulse' Magneto-Inertial Fusion Engine](#jp-10-impulse-magneto-inertial-fusion-engine)
+
+2,250 Science tech tier:
 * [X-7 'Asimov' Afterburning Fission Fragment Rocket Engine](#x-7-asimov-afterburning-fission-fragment-rocket-engine)
 * [X-2 'Heinlein' Nuclear Salt Water Rocket Engine](#x-2-heinlein-nuclear-salt-water-rocket-engine)
 * [JR-15 'Discovery' Spherical Tokamak Fusion Engine](#jr-15-discovery-spherical-tokamak-fusion-engine)
+
+4,000 Science tech tier:
 * [JR-45 'Fresnel' Mirror Cell Fusion Engine](#jr-45-fresnel-mirror-cell-fusion-engine)
 * [A-134NG 'Casaba' Antimatter Catalyzed Microfission Engine](#a-134ng-casaba-antimatter-catalyzed-microfission-engine)
 * [A-7007 'Dirac' Antimatter Initiated Microfusion Engine](#a-7007-dirac-antimatter-initiated-microfusion-engine)
+
+10,000 Science tech tier:
 * [K-80 'Hammertong' Inertial Confinement Fusion Engine](#k-80-hammertong-inertial-confinement-fusion-engine)
 * [JR-20A 'Ouroboros' Torroidal Tokamak Fusion Engine](#jr-20a-ouroboros-torroidal-tokamak-fusion-engine)
 * [JX-200 'Cascade' Axial Flow Z-Pinch Fusion Engine](#jx-200-cascade-axial-flow-z-pinch-fusion-engine)
