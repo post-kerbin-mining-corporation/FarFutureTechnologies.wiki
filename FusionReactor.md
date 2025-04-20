@@ -76,10 +76,10 @@ Documentation for FusionReactor
 - `ToggleActionName`: Determines the text shown to toggle the reactor. Can use `#LOC_` localization.
 - `Enabled`: Determines whether the reactor is on by default when a vessel is launched. Uses true and false values
 - `MinimumReactorPower`: Determines the minimum reactor throttle (expressed as a decimal fraction (eg. 0.9 = 90%, 0.1 = 10%)).
-- `Charged`: the value determining whether the engine is already charged when a vessel with the engine is launched. Uses true and false values.
-- `ChargeRate`: Decimal value, determines how fast the engine charges up.
-- `ChargeAmount`: Decimal value, determines the amount that the engine is charged when a vessel with the engine is launched.
-- `ChargeGoal`: The total amount of charge needed for the engine to start, expressed as Electric Charge (1 ElectricCharge = 1 KiloWatt)
+- `Charged`: the value determining whether the reactor is already charged when a vessel with the engine is launched. Uses true and false values.
+- `ChargeRate`: Decimal value, determines how fast the reactor charges up.
+- `ChargeAmount`: Decimal value, determines the amount that the reactor is charged when a vessel with the reactor is launched.
+- `ChargeGoal`: The total amount of charge needed for the engine to start, expressed as Electric Charge (1 ElectricCharge = 1 KiloWatt).
 - `ChargingLightRootTransform`: Determines the root transform that the reactor uses.
 - `OnLightTransformName`: Determines the transform used when on.
 - `OffLightTransformName`: Determines the transform used when off.
