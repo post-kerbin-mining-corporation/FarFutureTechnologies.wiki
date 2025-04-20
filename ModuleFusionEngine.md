@@ -14,7 +14,7 @@ Documentation for ModuleFusionEngine. ModuleFusionEngine makes it so that an eng
       ChargeAmount = 0
       ChargeGoal = 10000
 
-      // Animation Parameters
+      // Animation Parameters, not necessary
       ChargingLightRootTransformName = Placeholder_LightsPanel
       OnLightTransformName = PlaceholderLightsOn
       OffLightTransformName = PlaceholderLightsOff
